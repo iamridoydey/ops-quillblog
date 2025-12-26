@@ -1,0 +1,70 @@
+/* Reset some defaults */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* allow flexbox to stretch */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Use flexbox to push footer down */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header styling */
+header {
+  background: #2c3e50;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header .tagline {
+  font-style: italic;
+  color: #dcdcdc;
+}
+
+/* Blog posts */
+main {
+  flex: 1; /* take up remaining space */
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.post {
+  background: #fff;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.post .date {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #2c3e50;
+  color: #fff;
+  margin-top: auto; /* pushes footer to bottom */
+}
